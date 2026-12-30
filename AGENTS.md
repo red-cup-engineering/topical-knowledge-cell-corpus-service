@@ -1,16 +1,18 @@
 # Topical Knowledge Cell Corpus Service
 
-This settlement owns one bounded faculty: it validates a customer-owned topical
-knowledge-cell definition and forms a receipt-bound reconciliation intent for a
-separately used notebook provider. It never creates or mutates a notebook.
+Check the customer's definition of a topical knowledge cell. Prepare a
+request for the notebook provider to bring the notebook's sources up to
+date. Tie the request to the receipts that support it. The notebook
+provider handles the notebook. This service must never create or change it.
 
-The caller owns the Group's notes and records sources and disclosure decision. The service owns
-only its law, offers, resource account, reconciliation decisions, refusals, and
-provider-local witness history. RMN identity and RWIL/RDF durability cross
-their independently used provider boundaries; tests may inject doubles but
-production may not replace those providers with private implementations.
+The caller controls the Group's notes and records and decides what to
+share. This service keeps its own rules, offers, resource account,
+decisions, refusals, and history of what it observed.
 
-Nation-, colony-, Union-, and public-scope cells are explicitly
-non-authoritative projections. No result from this settlement is a central
-Union view or grants creation, upload, deletion, sharing, publication, report,
-payment, or customer-territory authority.
+Use the separate RMN service for identity and the RWIL/RDF service for
+storage. Tests can use substitutes. Production must use those providers.
+
+A cell shows a selection of records for a nation, colony, the Union, or
+the public. No selection speaks for the Union. A result gives no one
+permission to create, upload, delete, share, publish, request a report,
+make a payment, or act in a customer's territory.
